@@ -27,7 +27,12 @@ Au premier lancement, accepter l'accès au micro (ce sont les entrées de l'inte
 
 ## Faces des effets
 
-Si le logiciel WING-Edit est installé sur l'ordinateur, la console affiche les faces des effets avec ses images, lues sur place au lancement : aucune image n'est fournie avec la Console de Mixage. Sans WING-Edit, la console affiche ses propres faces redessinées.
+Si le logiciel WING-Edit est sur l'ordinateur, la console affiche les faces des effets avec ses images, lues sur place au lancement : aucune image n'est fournie avec la Console de Mixage. Sans WING-Edit, la console affiche ses propres faces redessinées.
+
+WING-Edit est cherché dans cet ordre :
+1. dans le dossier de la Console de Mixage : sous Windows, poser `WING-Edit.exe` dans `C:\Program Files\Console de Mixage` (l'application et le plugin VST3 l'y trouvent) ; sur Mac, poser `WING-Edit.app` à côté de `Console de Mixage.app` ;
+2. là où l'installeur de WING-Edit le met (Program Files, /Applications) ;
+3. sous Windows, sur le Bureau, dans Téléchargements ou dans Documents.
 
 ## Mentions
 
