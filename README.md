@@ -12,24 +12,31 @@ Ce dépôt ne contient que l'application, prête à installer.
 |---|---|
 | ![Mixview](images/mixview.jpg) | ![Routage](images/routage.jpg) |
 
-## Téléchargement
-
-| Système | Fichier |
-|---|---|
-| Windows 10 / 11 (64 bits) | [Console-de-Mixage-Windows.zip](Console-de-Mixage-Windows.zip) |
-| macOS 11 ou plus récent (Apple Silicon et Intel) | [Console-de-Mixage-mac.dmg](Console-de-Mixage-mac.dmg) |
-
 ## Installation
 
-### Windows
-1. Décompresser le zip.
-2. Double-cliquer sur « Installer Console de Mixage.bat » et accepter la demande d'administrateur.
-3. L'application est sur le Bureau et dans le Menu Démarrer ; le plugin VST3 est dans `C:\Program Files\Common Files\VST3`.
+L'installation télécharge toujours la dernière version publiée sur GitHub ; pour mettre à jour, il suffit de la refaire.
 
-### macOS
-1. Ouvrir l'image disque.
-2. Le logiciel n'est pas signé par un certificat Apple : ouvrir le Terminal, taper `bash ` (avec une espace), glisser « Installer.command » dans la fenêtre, puis Entrée.
-3. L'application va dans /Applications, le VST3 et l'AU dans ~/Library/Audio/Plug-Ins. Le fichier LISEZMOI de l'image disque donne le détail.
+### Windows 10 / 11 (64 bits)
+- Télécharger et lancer **[Installer-Console-de-Mixage.exe](https://github.com/BobFredGard/Console-de-Mixage-VST-Autonome/releases/latest/download/Installer-Console-de-Mixage.exe)**, puis accepter la demande d'administrateur.
+  Le logiciel n'a pas de certificat de signature : si Windows affiche « Windows a protégé votre ordinateur », cliquer sur « Informations complémentaires » puis « Exécuter quand même ».
+- Ou, dans PowerShell :
+  ```
+  irm https://raw.githubusercontent.com/BobFredGard/Console-de-Mixage-VST-Autonome/main/installer.ps1 | iex
+  ```
+
+L'application est sur le Bureau et dans le Menu Démarrer ; le plugin VST3 est dans `C:\Program Files\Common Files\VST3`. Désinstallation : Paramètres > Applications > Console de Mixage.
+
+### macOS 11 ou plus récent (Apple Silicon et Intel)
+- Dans le Terminal (le mot de passe de session est demandé) :
+  ```
+  curl -fsSL https://raw.githubusercontent.com/BobFredGard/Console-de-Mixage-VST-Autonome/main/installer.sh | bash
+  ```
+- Ou télécharger **[Console-de-Mixage-mac.pkg](https://github.com/BobFredGard/Console-de-Mixage-VST-Autonome/releases/latest/download/Console-de-Mixage-mac.pkg)** et l'ouvrir. Le paquet n'est pas signé par un certificat Apple : au premier essai, macOS le refuse ; aller dans Réglages Système > Confidentialité et sécurité, cliquer sur « Ouvrir quand même », puis relancer le paquet.
+
+L'application va dans /Applications, les plugins VST3 et AU dans /Library/Audio/Plug-Ins (pour tous les utilisateurs).
+
+### Sans connexion
+Les paquets complets restent disponibles : [Console-de-Mixage-Windows.zip](https://github.com/BobFredGard/Console-de-Mixage-VST-Autonome/releases/latest/download/Console-de-Mixage-Windows.zip) (décompresser, puis lancer « Installer Console de Mixage.bat ») et [Console-de-Mixage-mac.dmg](https://github.com/BobFredGard/Console-de-Mixage-VST-Autonome/releases/latest/download/Console-de-Mixage-mac.dmg) (voir le LISEZMOI de l'image disque).
 
 Au premier lancement, accepter l'accès au micro (ce sont les entrées de l'interface audio), puis choisir l'interface audio dans Options > réglages audio.
 
