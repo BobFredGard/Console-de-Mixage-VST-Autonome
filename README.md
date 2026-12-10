@@ -4,6 +4,8 @@ Console de mixage logicielle inspirée de la console numérique WING : 40 canaux
 
 Ce dépôt ne contient que l'application, prête à installer.
 
+![La console en vue 3D](images/console-3d.jpg)
+
 ![Accueil : la chaîne du canal sélectionné et les tranches](images/accueil.jpg)
 
 | Mixview : tous les canaux d'un coup d'œil | Routage : entrées, sources et sorties |
