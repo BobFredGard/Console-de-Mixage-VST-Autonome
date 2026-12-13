@@ -12,7 +12,7 @@ Ce dépôt ne contient que l'application, prête à installer.
 |---|---|
 | ![Mixview](images/mixview.jpg) | ![Routage](images/routage.jpg) |
 
-## La WING en 3D (0.4.1)
+## La WING en 3D (0.4.2)
 
 Quand CONFIG définit la console complète (40 canaux, 8 aux, 16 bus, 4 mains, 8 matrices), le bouton **WING 3D** ouvre la console entière en 3D : faders, touches de couches et écran tactile actifs, où tout ce que l'appli sait faire se règle au doigt ou à la molette.
 
@@ -22,7 +22,7 @@ Quand CONFIG définit la console complète (40 canaux, 8 aux, 16 bus, 4 mains, 8
 
 ![Les tranches : noms, couleurs et dessins des voies, couches de faders](images/wing-3d-tranches.png)
 
-| Écran : HOME | Écran : ICON/COLOR (couleur et dessin de la voie) |
+| Écran : HOME | Écran : ICON/COLOR (couleur et dessin de la voie, 7 familles d'icônes) |
 |---|---|
 | ![Page HOME](images/ecran-home.png) | ![Page ICON/COLOR](images/ecran-icon-color.png) |
 
