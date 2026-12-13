@@ -12,6 +12,22 @@ Ce dépôt ne contient que l'application, prête à installer.
 |---|---|
 | ![Mixview](images/mixview.jpg) | ![Routage](images/routage.jpg) |
 
+## La WING en 3D (0.4.0)
+
+Quand CONFIG définit la console complète (40 canaux, 8 aux, 16 bus, 4 mains, 8 matrices), le bouton **WING 3D** ouvre la console entière en 3D : faders et touches actifs, et un écran tactile où tout ce que l'appli sait faire se règle au doigt.
+
+| De face | De dessus |
+|---|---|
+| ![La WING en 3D, de face](images/wing-3d.png) | ![La WING en 3D, de dessus](images/wing-3d-dessus.png) |
+
+| Écran : HOME | Écran : EQ |
+|---|---|
+| ![Page HOME](images/ecran-home.png) | ![Page EQ](images/ecran-eq.png) |
+
+| Écran : GATE | Écran : stéréo (MAIN) |
+|---|---|
+| ![Page GATE](images/ecran-gate.png) | ![Outil stéréo](images/ecran-stereo.png) |
+
 ## Installation
 
 L'installation télécharge toujours la dernière version publiée sur GitHub ; pour mettre à jour, il suffit de la refaire.
