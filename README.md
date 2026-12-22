@@ -24,6 +24,10 @@ Quand CONFIG définit la console complète (40 canaux, 8 aux, 16 bus, 4 mains, 8
 |---|---|
 | ![La WONG en 3D, de dessus](images/wong-3d-dessus.jpg) | ![La WONG en 3D, de côté](images/wong-3d-cote.jpg) |
 
+Le bouton **FINITION**, en haut de la vue 3D, passe de la console grise à la console noire :
+
+![La WONG en 3D, finition noire](images/wong-3d-noire.jpg)
+
 ![Les tranches : noms, couleurs et dessins des voies, vumètres, couches de faders](images/wong-3d-tranches.jpg)
 
 | Écran : HOME | Écran : EQ, avec le spectre de la voie |
