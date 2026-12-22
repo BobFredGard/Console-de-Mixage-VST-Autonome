@@ -1,4 +1,4 @@
-# Console de Mixage
+# Console de Mixage et Séquenceur 48 Pistes
 
 La WONG, console de mixage logicielle : 40 canaux, 8 aux, bus, matrices, DCA, effets (réverbes, délais, modulations, égaliseurs, compresseurs, combinés), en application autonome et en plugin VST3 (et AU sur Mac).
 
