@@ -4,33 +4,39 @@ La WONG, console de mixage logicielle : 40 canaux, 8 aux, bus, matrices, DCA, ef
 
 Ce dépôt ne contient que l'application, prête à installer.
 
-![La console en vue 3D](images/console-3d.jpg)
+![La WONG en 3D](images/wong-3d.jpg)
 
-![Accueil : la chaîne du canal sélectionné et les tranches](images/accueil.jpg)
+![Accueil : la chaîne du canal sélectionné, son égaliseur avec le spectre en temps réel, et les tranches](images/accueil.jpg)
 
-| Mixview : tous les canaux d'un coup d'œil | Routage : entrées, sources et sorties |
+| Mixview : tous les canaux d'un coup d'œil, avec la vraie courbe de chaque EQ | Les faders en pleine page |
 |---|---|
-| ![Mixview](images/mixview.jpg) | ![Routage](images/routage.jpg) |
+| ![Mixview](images/mixview.jpg) | ![Faders en pleine page](images/faders.jpg) |
 
-## La WONG en 3D (0.4.8)
+## Égaliseurs
 
-Quand CONFIG définit la console complète (40 canaux, 8 aux, 16 bus, 4 mains, 8 matrices), le bouton **WONG 3D** ouvre la console entière en 3D : faders, touches de couches et écran tactile actifs, où tout ce que l'appli sait faire se règle au doigt ou à la molette. Glisser fait tourner la console autour du point sous la souris ; un double clic zoome sur la zone visée (quatre faders, afficheurs, section), un second revient.
+Un clic change le modèle d'égaliseur d'une voie : WONG EQ, SOUL Analogue, EVEN 88, EVEN 84, FORTISSIMO 110, PULSAR, MACH EQ4. La petite courbe de chaque voie montre la réponse réelle du modèle chargé, et des barres sous la courbe montrent en temps réel le contenu de la voie, après son égaliseur.
 
-| De face | De dessus |
+## La WONG en 3D
+
+Quand CONFIG définit la console complète (40 canaux, 8 aux, 16 bus, 4 mains, 8 matrices), le bouton **WONG 3D** ouvre la console entière en 3D : faders, touches de couches, vumètres et écran tactile actifs, où tout ce que l'appli sait faire se règle au doigt ou à la molette. Glisser fait tourner la console autour du point sous la souris ; un double clic zoome sur la zone visée (quatre faders, afficheurs, section), un second revient.
+
+| De dessus | De côté |
 |---|---|
-| ![La WONG en 3D, de face](images/wong-3d.png) | ![La WONG en 3D, de dessus](images/wong-3d-dessus.png) |
+| ![La WONG en 3D, de dessus](images/wong-3d-dessus.jpg) | ![La WONG en 3D, de côté](images/wong-3d-cote.jpg) |
 
-![Les tranches : noms, couleurs et dessins des voies, couches de faders](images/wong-3d-tranches.png)
+![Les tranches : noms, couleurs et dessins des voies, vumètres, couches de faders](images/wong-3d-tranches.jpg)
 
-| Écran : HOME | Écran : ICON/COLOR (couleur et dessin de la voie, 7 familles d'icônes) |
+| Écran : HOME | Écran : EQ, avec le spectre de la voie |
 |---|---|
-| ![Page HOME](images/ecran-home.png) | ![Page ICON/COLOR](images/ecran-icon-color.png) |
+| ![Page HOME](images/ecran-home.jpg) | ![Page EQ](images/ecran-eq.jpg) |
 
-| Écran : EQ | Écran : GATE |
+| Écran : METERS | Écran : GATE |
 |---|---|
-| ![Page EQ](images/ecran-eq.png) | ![Page GATE](images/ecran-gate.png) |
+| ![Page METERS](images/ecran-meters.jpg) | ![Page GATE](images/ecran-gate.jpg) |
 
-![Outil stéréo (page MAIN)](images/ecran-stereo.png)
+| Écran : ICON/COLOR (couleur et dessin de la voie, 7 familles d'icônes) | Écran : MAIN, outil stéréo |
+|---|---|
+| ![Page ICON/COLOR](images/ecran-icon-color.jpg) | ![Outil stéréo](images/ecran-stereo.jpg) |
 
 ## Écran ou faders en pleine page
 
