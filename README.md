@@ -1,6 +1,6 @@
 # Console de Mixage
 
-Console de mixage logicielle inspirée de la console numérique WING : 40 canaux, 8 aux, bus, matrices, DCA, effets (réverbes, délais, modulations, égaliseurs, compresseurs, combinés), en application autonome et en plugin VST3 (et AU sur Mac).
+La WONG, console de mixage logicielle : 40 canaux, 8 aux, bus, matrices, DCA, effets (réverbes, délais, modulations, égaliseurs, compresseurs, combinés), en application autonome et en plugin VST3 (et AU sur Mac).
 
 Ce dépôt ne contient que l'application, prête à installer.
 
@@ -12,15 +12,15 @@ Ce dépôt ne contient que l'application, prête à installer.
 |---|---|
 | ![Mixview](images/mixview.jpg) | ![Routage](images/routage.jpg) |
 
-## La WING en 3D (0.4.7)
+## La WONG en 3D (0.4.8)
 
-Quand CONFIG définit la console complète (40 canaux, 8 aux, 16 bus, 4 mains, 8 matrices), le bouton **WING 3D** ouvre la console entière en 3D : faders, touches de couches et écran tactile actifs, où tout ce que l'appli sait faire se règle au doigt ou à la molette.
+Quand CONFIG définit la console complète (40 canaux, 8 aux, 16 bus, 4 mains, 8 matrices), le bouton **WONG 3D** ouvre la console entière en 3D : faders, touches de couches et écran tactile actifs, où tout ce que l'appli sait faire se règle au doigt ou à la molette. Glisser fait tourner la console autour du point sous la souris ; un double clic zoome sur la zone visée (quatre faders, afficheurs, section), un second revient.
 
 | De face | De dessus |
 |---|---|
-| ![La WING en 3D, de face](images/wing-3d.png) | ![La WING en 3D, de dessus](images/wing-3d-dessus.png) |
+| ![La WONG en 3D, de face](images/wong-3d.png) | ![La WONG en 3D, de dessus](images/wong-3d-dessus.png) |
 
-![Les tranches : noms, couleurs et dessins des voies, couches de faders](images/wing-3d-tranches.png)
+![Les tranches : noms, couleurs et dessins des voies, couches de faders](images/wong-3d-tranches.png)
 
 | Écran : HOME | Écran : ICON/COLOR (couleur et dessin de la voie, 7 familles d'icônes) |
 |---|---|
@@ -31,6 +31,10 @@ Quand CONFIG définit la console complète (40 canaux, 8 aux, 16 bus, 4 mains, 8
 | ![Page EQ](images/ecran-eq.png) | ![Page GATE](images/ecran-gate.png) |
 
 ![Outil stéréo (page MAIN)](images/ecran-stereo.png)
+
+## Sessions
+
+LIBRARY > SESSIONS enregistre toute la console (réglages, routage, effets, plugins) et la séquence dans un dossier, à rouvrir plus tard. Dans l'application, Cmd+S (Ctrl+S sous Windows) enregistre la session en cours.
 
 ## Installation
 
