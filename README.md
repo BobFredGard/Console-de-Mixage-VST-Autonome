@@ -38,6 +38,12 @@ Quand CONFIG définit la console complète (40 canaux, 8 aux, 16 bus, 4 mains, 8
 |---|---|
 | ![Page ICON/COLOR](images/ecran-icon-color.jpg) | ![Outil stéréo](images/ecran-stereo.jpg) |
 
+## Séquenceur
+
+![Séquenceur : tempo, clic, grille en mesures](images/sequenceur.jpg)
+
+Une piste par canal et par aux : enregistrement, import WAV, FLAC, MP3 et OGG, automation, repères, boucle et punch. La seconde ligne règle le **tempo** et la mesure, le **clic** (niveau et sortie audio au choix, jamais enregistré), la **grille** à la noire, à la croche ou à la double croche, et l'**aimant** qui y accroche les régions, leurs bords, la boucle et la tête de lecture (touche Alt en glissant : sans aimant).
+
 ## Écran ou faders en pleine page
 
 En vue 2D, trois boutons en haut à droite montrent l'écran seul (séquenceur ou toute autre page), l'écran et les faders, ou les faders seuls.
