@@ -56,6 +56,10 @@ En vue 2D, trois boutons en haut à droite montrent l'écran seul (séquenceur o
 
 LIBRARY > SESSIONS enregistre toute la console (réglages, routage, effets, plugins) et la séquence dans un dossier, à rouvrir plus tard. Dans l'application, Cmd+S (Ctrl+S sous Windows) enregistre la session en cours.
 
+## Scènes de la vraie console
+
+LIBRARY > **IMPORTER UNE SCÈNE WONG** lit un fichier `.snap` de la console ou de WING-Edit et en fait une scène de l'application. **ÉCRIRE POUR LA WONG** fait l'inverse : la console telle qu'elle est, dans une copie d'une vraie scène, où seuls les réglages différents changent. Rien n'est envoyé à la console : le fichier se charge par WING-Edit ou par clé USB.
+
 ## Installation
 
 L'installation télécharge toujours la dernière version publiée sur GitHub ; pour mettre à jour, il suffit de la refaire.
