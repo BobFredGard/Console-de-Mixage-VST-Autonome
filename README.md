@@ -32,6 +32,10 @@ Quand CONFIG définit la console complète (40 canaux, 8 aux, 16 bus, 4 mains, 8
 
 ![Outil stéréo (page MAIN)](images/ecran-stereo.png)
 
+## Écran ou faders en pleine page
+
+En vue 2D, trois boutons en haut à droite montrent l'écran seul (séquenceur ou toute autre page), l'écran et les faders, ou les faders seuls.
+
 ## Sessions
 
 LIBRARY > SESSIONS enregistre toute la console (réglages, routage, effets, plugins) et la séquence dans un dossier, à rouvrir plus tard. Dans l'application, Cmd+S (Ctrl+S sous Windows) enregistre la session en cours.
