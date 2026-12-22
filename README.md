@@ -12,6 +12,14 @@ Ce dépôt ne contient que l'application, prête à installer.
 |---|---|
 | ![Mixview](images/mixview.jpg) | ![Faders en pleine page](images/faders.jpg) |
 
+## Mixer depuis une tablette
+
+Le bouton **TABLETTE** de l'application donne une adresse à ouvrir dans le navigateur d'une tablette du même Wi-Fi. L'écran **ESSENTIEL** s'y ouvre directement sur le mixage, couché ou debout : on glisse le doigt sur une colonne pour régler son niveau, plusieurs à la fois si on veut. Il s'ouvre aussi sur l'ordinateur, par le bouton ESSENTIEL.
+
+| Mixage | Voie |
+|---|---|
+| ![Écran ESSENTIEL : mixage](images/essentiel-mixage.jpg) | ![Écran ESSENTIEL : une voie](images/essentiel-voie.jpg) |
+
 ## Égaliseurs
 
 Un clic change le modèle d'égaliseur d'une voie : WONG EQ, SOUL Analogue, EVEN 88, EVEN 84, FORTISSIMO 110, PULSAR, MACH EQ4. La petite courbe de chaque voie montre la réponse réelle du modèle chargé, et des barres sous la courbe montrent en temps réel le contenu de la voie, après son égaliseur.
