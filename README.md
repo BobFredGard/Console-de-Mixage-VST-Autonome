@@ -24,6 +24,14 @@ Le bouton **TABLETTE** de l'application donne une adresse à ouvrir dans le navi
 
 Un clic change le modèle d'égaliseur d'une voie : WONG EQ, SOUL Analogue, EVEN 88, EVEN 84, FORTISSIMO 110, PULSAR, MACH EQ4. La petite courbe de chaque voie montre la réponse réelle du modèle chargé, et des barres sous la courbe montrent en temps réel le contenu de la voie, après son égaliseur.
 
+## Le rack Mes Amps
+
+Huit effets de studio en plus, à choisir sur **toutes les voies** (canaux, aux, bus, mains et matrices) comme les autres modèles : cinq en dynamique (compresseur de bus, vari-mu, optique, FET, limiteur de crête) et trois en égaliseur (passif à lampes, console, six bandes avec coupures jusqu'à 48 dB par octave).
+
+**Ces huit effets n'existent que dans l'application : ils ne peuvent pas être exportés vers une vraie console WING.** C'est écrit sur chaque face et dans les listes. Dans une scène écrite pour la console, l'emplacement garde l'effet de la scène de base, arrêté, et le rapport le signale.
+
+![Les huit effets du rack Mes Amps](images/rack-mes-amps.jpg)
+
 ## La WONG en 3D
 
 Quand CONFIG définit la console complète (40 canaux, 8 aux, 16 bus, 4 mains, 8 matrices), le bouton **WONG 3D** ouvre la console entière en 3D : faders, touches de couches, vumètres et écran tactile actifs, où tout ce que l'appli sait faire se règle au doigt ou à la molette. Glisser fait tourner la console autour du point sous la souris ; un double clic zoome sur la zone visée (quatre faders, afficheurs, section), un second revient.
