@@ -54,9 +54,11 @@ Le bouton **FINITION**, en haut de la vue 3D, passe de la console grise à la co
 
 ![Séquenceur : tempo, clic, grille, réglages de la région choisie](images/sequenceur.jpg)
 
-Une piste par canal et par aux : enregistrement, import WAV, FLAC, MP3 et OGG, automation, repères, boucle et punch. La seconde ligne règle le **tempo** et la mesure, le **clic** (niveau et sortie audio au choix, jamais enregistré), la **grille** à la noire, à la croche ou à la double croche, et l'**aimant** qui y accroche les régions, leurs bords, la boucle et la tête de lecture (touche Alt en glissant : sans aimant).
+Une piste par canal et par aux : enregistrement, import WAV, FLAC, MP3 et OGG, automation, repères, boucle et punch. La seconde ligne règle le **tempo** et la mesure, le **clic** (niveau et sortie audio au choix, jamais enregistré), la **grille** à la noire, à la croche ou à la double croche, et l'**aimant** qui y accroche les régions, leurs bords, la boucle et la tête de lecture (Cmd ou Ctrl en glissant : sans aimant).
 
 La troisième ligne règle les régions choisies : gain, muet, **fondus** (ou en tirant leurs coins hauts), **fondu enchaîné**, choix entre les **prises** superposées, copier, coller, dupliquer. Maj + clic en choisit plusieurs, Maj + glisser les entoure. Tout s'annule et se rétablit (Cmd+Z, Ctrl+Z sous Windows).
+
+**Couper, raccourcir, étirer** : S coupe à la tête de lecture, tirer un bord raccourcit ou rallonge, et **Alt + tirer un bord** (ou bouton ÉTIRER) étire le même son, plus lent ou plus rapide, de ×0,25 à ×4 ; les régions choisies ensemble suivent. HAUTEUR allumé, la note reste la même et les attaques restent nettes ; éteint, elle suit la vitesse, comme une bande. Les fichiers ne sont jamais modifiés.
 
 Le tempo se tape avec TAP, ou suit celui du logiciel hôte dans le plugin ; les **délais** des effets peuvent s'y caler (page EFFETS, liste Tempo). Un **décompte** d'une ou deux mesures peut précéder l'enregistrement. **EXPORTER** écrit le mixage en WAV 16, 24 ou 32 bits, avec les effets et l'automation, et au choix un fichier par piste et par bus.
 
