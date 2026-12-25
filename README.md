@@ -24,6 +24,10 @@ Le bouton **TABLETTE** de l'application donne une adresse à ouvrir dans le navi
 
 Un clic change le modèle d'égaliseur d'une voie : WONG EQ, SOUL Analogue, EVEN 88, EVEN 84, FORTISSIMO 110, PULSAR, MACH EQ4. La petite courbe de chaque voie montre la réponse réelle du modèle chargé, et des barres sous la courbe montrent en temps réel le contenu de la voie, après son égaliseur.
 
+## Comparer avec et sans traitements
+
+Le bouton **BYPASS** coupe d'un coup tous les gates, égaliseurs, compresseurs, effets et plugins de toutes les voies, puis les remet, sans changer aucun réglage. Les filtres d'entrée, faders et panoramiques restent actifs. L'export audio garde toujours les effets.
+
 ## Le rack Mes Amps
 
 Huit effets de studio en plus, à choisir sur **toutes les voies** (canaux, aux, bus, mains et matrices) comme les autres modèles : cinq en dynamique (compresseur de bus, vari-mu, optique, FET, limiteur de crête) et trois en égaliseur (passif à lampes, console, six bandes avec coupures jusqu'à 48 dB par octave).
