@@ -24,6 +24,10 @@ Le bouton **TABLETTE** de l'application donne une adresse à ouvrir dans le navi
 
 Un clic change le modèle d'égaliseur d'une voie : WONG EQ, SOUL Analogue, EVEN 88, EVEN 84, FORTISSIMO 110, PULSAR, MACH EQ4. La petite courbe de chaque voie montre la réponse réelle du modèle chargé, et des barres sous la courbe montrent en temps réel le contenu de la voie, après son égaliseur.
 
+## Effets dans les inserts
+
+La page **INSERT** d'une voie montre l'effet et ses réglages : on le règle, on change son type, on le dose ou on le retire sans passer par la page des effets. Si l'insert est vide, on choisit un type et WONG prend lui-même un emplacement FX libre. C'est pareil sur l'écran de la WONG 3D, dans la console à plat et dans ESSENTIEL.
+
 ## Comparer avec et sans traitements
 
 Le bouton **BYPASS** coupe d'un coup tous les gates, égaliseurs, compresseurs, effets et plugins de toutes les voies, puis les remet, sans changer aucun réglage. Les filtres d'entrée, faders et panoramiques restent actifs. L'export audio garde toujours les effets.
